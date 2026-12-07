@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.10](https://github.com/RockefellerArchiveCenter/as_export/compare/v1.0.9...v1.0.10) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([4d888e5](https://github.com/RockefellerArchiveCenter/as_export/commit/4d888e5e9fac1c8d2de3566f1028b5e11a1ac1c3))
+* **deps:** Scheduled dependency updates ([4d888e5](https://github.com/RockefellerArchiveCenter/as_export/commit/4d888e5e9fac1c8d2de3566f1028b5e11a1ac1c3))
+* **deps:** Scheduled dependency updates ([361e206](https://github.com/RockefellerArchiveCenter/as_export/commit/361e206a141ac35204e956b453af44253dd2e017))
+* **deps:** Scheduled dependency updates ([361e206](https://github.com/RockefellerArchiveCenter/as_export/commit/361e206a141ac35204e956b453af44253dd2e017))
+* **deps:** Scheduled dependency updates ([0c9fa30](https://github.com/RockefellerArchiveCenter/as_export/commit/0c9fa30f1dec648b2e5e37f29cbe5e3cb7686705))
+
 ## [1.0.9](https://github.com/RockefellerArchiveCenter/as_export/compare/v1.0.8...v1.0.9) (2026-11-19)
 
 
